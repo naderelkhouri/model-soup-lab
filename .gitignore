@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# PyTorch / Training Outputs & Checkpoints
+outputs/
+checkpoints/
+merged_model/
+export/
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.gguf
+
+# Data & Cache
+data/processed/*.jsonl
+data/processed/*.parquet
+!data/processed/.gitkeep
+.cache/
+hf_cache/
+
+# Environments & Secret Keys
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/

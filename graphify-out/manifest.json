@@ -1,0 +1,87 @@
+{
+  "src/benchmark_eval.py": {
+    "mtime": 1788024548.306712,
+    "ast_hash": "2d80943a974adb524dfd658331d97df9",
+    "semantic_hash": ""
+  },
+  "src/dataset_prep.py": {
+    "mtime": 1788024303.8236942,
+    "ast_hash": "287937363f5fe0233c6450a0e16c31b4",
+    "semantic_hash": ""
+  },
+  "src/export_gguf.py": {
+    "mtime": 1788024540.2367773,
+    "ast_hash": "de6f7fc94c40b7eff52469f41ea3ca3d",
+    "semantic_hash": ""
+  },
+  "src/run_merge.py": {
+    "mtime": 1788024529.672863,
+    "ast_hash": "b95f9776414f9eed4e2b2cdf141de9fb",
+    "semantic_hash": ""
+  },
+  "src/train_qlora.py": {
+    "mtime": 1788024535.5288155,
+    "ast_hash": "f617c847f5216790010c06b89767edeb",
+    "semantic_hash": ""
+  },
+  "tests/test_dataset_prep.py": {
+    "mtime": 1788025591.7892513,
+    "ast_hash": "7a054f60bbf751b1f19371435a8e7358",
+    "semantic_hash": ""
+  },
+  "tests/test_merge_configs.py": {
+    "mtime": 1788027283.9918108,
+    "ast_hash": "61df588613ce0b7b78f458e62226be14",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1788024218.360387,
+    "ast_hash": "13d9efe12040d73fd214d5f70f5ec34b",
+    "semantic_hash": ""
+  },
+  "configs/merge/dare_ties_example.yaml": {
+    "mtime": 1788024257.975066,
+    "ast_hash": "3ffcc7977d8f04e393d1e3b5d3645bf4",
+    "semantic_hash": ""
+  },
+  "configs/merge/linear_soup.yaml": {
+    "mtime": 1788024263.4550214,
+    "ast_hash": "a6fb16caebe8e70768b4ee1d7a6b5833",
+    "semantic_hash": ""
+  },
+  "configs/merge/slerp_example.yaml": {
+    "mtime": 1788024254.359095,
+    "ast_hash": "4701f05d2c44e9ba636d3466317da8dc",
+    "semantic_hash": ""
+  },
+  "configs/training/qlora_llama3.yaml": {
+    "mtime": 1788024266.8019943,
+    "ast_hash": "6922b1bfe81a74838a5e8b1950963d7a",
+    "semantic_hash": ""
+  },
+  "configs/training/qlora_qwen25.yaml": {
+    "mtime": 1788024270.3919652,
+    "ast_hash": "f367bc1eae2ee75e36a011948edb8705",
+    "semantic_hash": ""
+  },
+  "docs/reports/RESUMO-SESSAO-INICIAL.md": {
+    "mtime": 1788024250.6431253,
+    "ast_hash": "d864de803e83c006c302d1fe9be84165",
+    "semantic_hash": ""
+  },
+  "docs/roadmaps/ROADMAP-MODEL-SOUP-LAB.md": {
+    "mtime": 1788024242.3463404,
+    "ast_hash": "8633f9bd125be6ec2bf119a94204ac34",
+    "semantic_hash": ""
+  },
+  "docs/specs/SPEC-MODEL-SOUP-LAB.md": {
+    "mtime": 1788024237.9472282,
+    "ast_hash": "f588829819f07a39e87e0877f9edb14e",
+    "semantic_hash": ""
+  },
+  "requirements.txt": {
+    "mtime": 1788024221.7163599,
+    "ast_hash": "67ab6de9e1f3818fc6e4c70e2770d81f",
+    "semantic_hash": ""
+  }
+}

@@ -1,0 +1,19 @@
+# Receita de Model Soup: DARE TIES
+# Ideal para fundir 3 ou mais modelos eliminando ruídos e conflitos de parâmetros
+
+models:
+  - model: meta-llama/Llama-3.1-8B-Instruct
+    # Modelo base
+  - model: cognitivecomputations/dolphin-2.9.2-llama3-8b
+    parameters:
+      density: 0.5
+      weight: 0.4
+  - model: NousResearch/Hermes-3-Llama-3.1-8B
+    parameters:
+      density: 0.5
+      weight: 0.6
+merge_method: dare_ties
+base_model: meta-llama/Llama-3.1-8B-Instruct
+parameters:
+  int8_mask: true
+dtype: bfloat16
